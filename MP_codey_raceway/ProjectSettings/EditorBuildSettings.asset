@@ -14,4 +14,7 @@ EditorBuildSettings:
   - enabled: 1
     path: Assets/Scenes/win scene.unity
     guid: 425f7079d2490b14fa3b8c831b9fe412
+  - enabled: 1
+    path: Assets/Scenes/plsy yhr gsmr boi.unity
+    guid: ec4d7aa7d3fdbfe41983e4a7511f9981
   m_configObjects: {}
